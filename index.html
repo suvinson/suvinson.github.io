@@ -151,15 +151,15 @@ h2 em{font-style:normal;color:var(--muted)}
   box-shadow:0 20px 60px rgba(0,0,0,.22);
 }
 .card.featured:hover{border-color:var(--accent)}
-.feat-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:28px;align-items:center}
+.feat-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:28px;align-items:stretch}
 .feat-panel{
-  background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:22px;
-  display:flex;flex-direction:column;gap:14px;
+  background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:22px 24px;
+  display:flex;flex-direction:column;justify-content:space-between;gap:14px;
 }
-.feat-metric{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:10px}
+.feat-metric{display:flex;flex-direction:column;gap:4px;border-bottom:1px solid var(--line);padding-bottom:12px}
 .feat-metric:last-child{border-bottom:none;padding-bottom:0}
-.feat-metric b{font-size:20px;font-weight:700;color:var(--accent);letter-spacing:-.02em}
-.feat-metric span{font-size:13px;color:var(--muted)}
+.feat-metric b{font-size:19px;font-weight:700;color:var(--accent);letter-spacing:-.02em;line-height:1.2}
+.feat-metric span{font-size:13px;color:var(--muted);line-height:1.4}
 .c2{grid-column:span 2}.c3{grid-column:span 3}.c4{grid-column:span 4}.c6{grid-column:span 6}
 .card h3{font-size:26px;font-weight:700;letter-spacing:-.025em;line-height:1.18;margin-bottom:10px}
 .card p{color:var(--muted);font-size:16px;line-height:1.55}
@@ -344,9 +344,18 @@ footer{border-top:1px solid var(--line);padding:26px 22px;text-align:center;font
           </div>
         </div>
         <div class="feat-panel">
-          <div class="feat-metric"><b>4,100+</b><span>Questions across 4 tracks</span></div>
-          <div class="feat-metric"><b>C · C++ · Java · Py</b><span>Unit 2 traces + Unit 1 OOP</span></div>
-          <div class="feat-metric"><b>Google OAuth</b><span>Cloud stats &amp; live rank</span></div>
+          <div class="feat-metric">
+            <b>4,100+ Questions</b>
+            <span>Numerical, Verbal, Aptitude &amp; Coding</span>
+          </div>
+          <div class="feat-metric">
+            <b>C · C++ · Java · Python</b>
+            <span>Unit 2 traces + dedicated OOP tracks</span>
+          </div>
+          <div class="feat-metric">
+            <b>Google OAuth + Supabase</b>
+            <span>Cloud sync, live rank &amp; Cloudflare CI/CD</span>
+          </div>
         </div>
       </div>
     </div>
